@@ -17,8 +17,8 @@ from 以下の部分(`local`)はソースクエリ、where 以下の部分(`to c
 
 # より詳しい内容
 
-ソースクエリについては [Sources](KQ_Sources) を、フィルタクエリについては [Expressions](KQ_Expressions) をご覧ください。  
-クエリの具体的なサンプルについては [Examples](KQ_Example) をご覧ください。
+ソースクエリについては [[Sources|KQ_Sources]] を、フィルタクエリについては [[Expressions|KQ_Expressions]] をご覧ください。  
+クエリの具体的なサンプルについては [[Examples|KQ_Example]] をご覧ください。
 
 # 技術的な内容
 

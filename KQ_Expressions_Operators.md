@@ -11,8 +11,8 @@
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -29,10 +29,10 @@
  </tr>
 </table>
 
- この場合、左辺としてSetを指定した場合、右辺にはSetかNumericを指定でき、結果はBooleanとなることがわかります。  
-左辺にStringを指定した場合、右辺はStringのみを指定でき、結果はBooleanです。
+ この場合、左項としてSetを指定した場合、右項にはSetかNumericを指定でき、結果はBooleanとなることがわかります。  
+左項にStringを指定した場合、右項はStringのみを指定でき、結果はBooleanです。
 
-また、**この表は上から優先されます。**左辺にSetを、右辺にNumericかSetを指定した場合、右辺はNumericが優先されます。  
+また、**この表は上から優先されます。**左項にSetを、右項にNumericかSetを指定した場合、右項はNumericが優先されます。  
 
 **この挙動は、いくつかのフィルタにおいて非常に重要です。** たとえば、 to contains us とした場合と us contains to とした場合では、toがNumericとして扱われるかSetとして扱われるかが異なります。toはSetのときはすべての返信先のユーザーIDを返しますが、Numericとして扱われるとメインの返信先のIDしか返しません。
 
@@ -63,13 +63,13 @@
 
 ## \* 
 
-両辺の数値について、乗算を行います。  
-集合型が指定されたときは、両辺の積集合、共通部分を取り出します。
+両項の数値について、乗算を行います。  
+集合型が指定されたときは、両項の積集合、共通部分を取り出します。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
   <tr align=center>
@@ -90,12 +90,12 @@ our.following などと同等の表現として \*.following
 
 ## /
 
-両辺の数値について、除算を行います。
+両項の数値について、除算を行います。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
   <tr align=center>
@@ -105,18 +105,18 @@ our.following などと同等の表現として \*.following
  </tr>
 </table>
 
-フィルタについては、右辺が 0 となる場合、この演算子は 0 を返します。  
+フィルタについては、右項が 0 となる場合、この演算子は 0 を返します。  
 ただし、SQL化される際はその限りではないため、この挙動を前提とするフィルタは構成しないようにしてください。
 
 ## +
 
-両辺の数値について、除算を行います。
-集合型が指定されたときは、両辺の和集合を取得します。
+両項の数値について、除算を行います。
+集合型が指定されたときは、両項の和集合を取得します。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
   <tr align=center>
@@ -133,13 +133,13 @@ our.following などと同等の表現として \*.following
 
 ## -
 
-両辺の数値について、除算を行います。
-集合型が指定されたときは、左辺から右辺を引いた差集合を取得します。
+両項の数値について、除算を行います。
+集合型が指定されたときは、左項から右項を引いた差集合を取得します。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
   <tr align=center>
@@ -156,15 +156,15 @@ our.following などと同等の表現として \*.following
 
 ## in, <- 
 
-左辺に与えた数値が右辺の集合に含まれるかを調べます。
+左項に与えた数値が右項の集合に含まれるかを調べます。
 
-左辺が集合の場合、共通部分が存在するかを調べます。
+左項が集合の場合、共通部分が存在するかを調べます。
 
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -179,16 +179,16 @@ our.following などと同等の表現として \*.following
 
 ## contains, ->
 
-左辺に与えた集合に右辺の数値が含まれるかを調べます。
+左項に与えた集合に右項の数値が含まれるかを調べます。
 
-右辺が集合の場合、共通部分が存在するかを調べます。
+右項が集合の場合、共通部分が存在するかを調べます。
 
-左辺が文字列の場合、右辺の文字列を含むかを調べます。
+左項が文字列の場合、右項の文字列を含むかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -207,12 +207,12 @@ our.following などと同等の表現として \*.following
 
 ## startswith, startwith
 
-左辺に与えた文字列の先頭が右辺に与えた文字列と合致するかを調べます。
+左項に与えた文字列の先頭が右項に与えた文字列と合致するかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -224,12 +224,12 @@ our.following などと同等の表現として \*.following
 
 ## endswith, endwith
 
-左辺に与えた文字列の末尾が右辺に与えた文字列と合致するかを調べます。
+左項に与えた文字列の末尾が右項に与えた文字列と合致するかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -241,12 +241,12 @@ our.following などと同等の表現として \*.following
 
 ## match, regex
 
-左辺に与えた文字列が右辺で与えたパターンに合致するかを調べます。
+左項に与えた文字列が右項で与えたパターンに合致するかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -258,12 +258,12 @@ our.following などと同等の表現として \*.following
 
 ## <
 
-左辺に与えた数値が右辺よりも小さいかを調べます。
+左項に与えた数値が右項よりも小さいかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -275,12 +275,12 @@ our.following などと同等の表現として \*.following
 
 ## <=
 
-左辺に与えた数値が右辺よりも小さいか、または等しいかを調べます。
+左項に与えた数値が右項よりも小さいか、または等しいかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -292,12 +292,12 @@ our.following などと同等の表現として \*.following
 
 ## >
 
-左辺に与えた数値が右辺よりも大きいかを調べます。
+左項に与えた数値が右項よりも大きいかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -310,12 +310,12 @@ our.following などと同等の表現として \*.following
 
 ## >=
 
-左辺に与えた数値が右辺よりも大きいか、または等しいかを調べます。
+左項に与えた数値が右項よりも大きいか、または等しいかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -327,12 +327,12 @@ our.following などと同等の表現として \*.following
 
 ## =, ==
 
-左辺と右辺が等しいかを調べます。
+左項と右項が等しいかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -352,12 +352,12 @@ our.following などと同等の表現として \*.following
 
 ## !=
 
-左辺と右辺が等しくないかを調べます。
+左項と右項が等しくないかを調べます。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -377,12 +377,12 @@ our.following などと同等の表現として \*.following
 
 ## &, &&
 
-左辺と右辺の論理積、ANDを取得します。
+左項と右項の論理積、ANDを取得します。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -394,12 +394,12 @@ our.following などと同等の表現として \*.following
 
 ## |, ||
 
-左辺と右辺の論理和、ORを取得します。
+左項と右項の論理和、ORを取得します。
 
 <table>
  <tr bgcolor="#cccccc">
-  <th>左辺</th>
-  <th>右辺</th>
+  <th>左項</th>
+  <th>右項</th>
   <th>戻り値</th>
  </tr>
  <tr align=center>
@@ -408,5 +408,3 @@ our.following などと同等の表現として \*.following
   <td>Boolean</td>
  </tr>
 </table>
-
-

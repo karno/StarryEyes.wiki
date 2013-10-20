@@ -1,0 +1,412 @@
+# フィルタクエリの演算子について
+フィルタクエリの演算子はその多くがBooleanを返します。この場合、フィルタの直下に置くことができます。  
+しかし、それ以外を返す演算子を利用する場合、他の演算子と組み合わせてBooleanを返すようにしなければなりません。  
+フィルタクエリの型については[[KQ_Expressions|フィルタクエリについて]]をご覧ください。
+
+また、フィルタ演算には括弧 `()`が利用可能です。括弧で囲った部分は先に評価されます。
+
+## みかた
+
+演算子の型テーブルは以下のように表記されます。(例: contains の場合)
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td rowspan=3>Boolean</td>
+ </tr>
+ <tr align=center>
+  <td rowspan=2>Set</td>
+  <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>Set</td>
+ </tr>
+</table>
+
+ この場合、左辺としてSetを指定した場合、右辺にはSetかNumericを指定でき、結果はBooleanとなることがわかります。  
+左辺にStringを指定した場合、右辺はStringのみを指定でき、結果はBooleanです。
+
+また、**この表は上から優先されます。**左辺にSetを、右辺にNumericかSetを指定した場合、右辺はNumericが優先されます。  
+
+**この挙動は、いくつかのフィルタにおいて非常に重要です。** たとえば、 to contains us とした場合と us contains to とした場合では、toがNumericとして扱われるかSetとして扱われるかが異なります。toはSetのときはすべての返信先のユーザーIDを返しますが、Numericとして扱われるとメインの返信先のIDしか返しません。
+
+さらに、rts などはさらに大きく異なり、 rts contains us と書こうとして us contains rts と記述してしまった場合、正しい結果が一切得られないことになるでしょう。なぜなら、rts は Numeric として扱われた際には「被リツイート数」を返すからです！
+
+# 演算子一覧
+
+これら演算子は、**この項目に記述されている順番に**優先して処理されます。  
+ですから、`rts * 3 + 5 > favs` は ` ((rts * 3) + 5) > favs` の順番で評価されます。
+
+## !
+
+単項演算子です。Booleanを取り、その否定を返します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>項</th>
+  <th>戻り値</th>
+ </tr>
+  <tr align=center>
+  <td>Boolean</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+括弧と組み合わせた形である`!()`は多くの場面で利用可能です。
+たとえば、`!(rts contains @karno)`とすると、@karnoがRTしていないツイートを抽出できます。
+
+## \* 
+
+両辺の数値について、乗算を行います。  
+集合型が指定されたときは、両辺の積集合、共通部分を取り出します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+  <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+  <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
+ </tr>
+</table>
+
+なお、**項としての \* も存在します**。  
+our.following などと同等の表現として \*.following
+が利用可能ですが、混乱するのでやめたほうが無難です。
+
+## /
+
+両辺の数値について、除算を行います。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+  <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+</table>
+
+フィルタについては、右辺が 0 となる場合、この演算子は 0 を返します。  
+ただし、SQL化される際はその限りではないため、この挙動を前提とするフィルタは構成しないようにしてください。
+
+## +
+
+両辺の数値について、除算を行います。
+集合型が指定されたときは、両辺の和集合を取得します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+  <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+  <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
+ </tr>
+</table>
+
+## -
+
+両辺の数値について、除算を行います。
+集合型が指定されたときは、左辺から右辺を引いた差集合を取得します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+  <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+  <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
+ </tr>
+</table>
+
+## in, <- 
+
+左辺に与えた数値が右辺の集合に含まれるかを調べます。
+
+左辺が集合の場合、共通部分が存在するかを調べます。
+
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td rowspan=2>Set</td>
+  <td rowspan=2>Boolean</td>
+ </tr>
+ <tr align=center>
+  <td>Set</td>
+ </tr>
+</table>
+
+## contains, ->
+
+左辺に与えた集合に右辺の数値が含まれるかを調べます。
+
+右辺が集合の場合、共通部分が存在するかを調べます。
+
+左辺が文字列の場合、右辺の文字列を含むかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td rowspan=3>Boolean</td>
+ </tr>
+ <tr align=center>
+  <td rowspan=2>Set</td>
+  <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>Set</td>
+ </tr>
+</table>
+
+## startswith, startwith
+
+左辺に与えた文字列の先頭が右辺に与えた文字列と合致するかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## endswith, endwith
+
+左辺に与えた文字列の末尾が右辺に与えた文字列と合致するかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## match, regex
+
+左辺に与えた文字列が右辺で与えたパターンに合致するかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## <
+
+左辺に与えた数値が右辺よりも小さいかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## <=
+
+左辺に与えた数値が右辺よりも小さいか、または等しいかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## >
+
+左辺に与えた数値が右辺よりも大きいかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+
+## >=
+
+左辺に与えた数値が右辺よりも大きいか、または等しいかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## ==
+
+左辺と右辺が等しいかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Boolean</td>
+  <td>Boolean</td>
+  <td rowspan=3>Boolean</td>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+ </tr>
+</table>
+
+## !=
+
+左辺と右辺が等しくないかを調べます。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Boolean</td>
+  <td>Boolean</td>
+  <td rowspan=3>Boolean</td>
+ </tr>
+ <tr align=center>
+  <td>Numeric</td>
+  <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+ </tr>
+</table>
+
+## &, &&
+
+左辺と右辺の論理積、ANDを取得します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Boolean</td>
+  <td>Boolean</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+## |, ||
+
+左辺と右辺の論理和、ORを取得します。
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>左辺</th>
+  <th>右辺</th>
+  <th>戻り値</th>
+ </tr>
+ <tr align=center>
+  <td>Boolean</td>
+  <td>Boolean</td>
+  <td>Boolean</td>
+ </tr>
+</table>
+
+

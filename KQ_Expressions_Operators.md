@@ -13,7 +13,7 @@
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>String</td>
@@ -50,7 +50,7 @@
 <table>
  <tr bgcolor="#cccccc">
   <th>項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
   <tr align=center>
   <td>Boolean</td>
@@ -70,7 +70,7 @@
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
   <tr align=center>
   <td>Numeric</td>
@@ -96,7 +96,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
   <tr align=center>
   <td>Numeric</td>
@@ -117,7 +117,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
   <tr align=center>
   <td>Numeric</td>
@@ -140,7 +140,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
   <tr align=center>
   <td>Numeric</td>
@@ -165,7 +165,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Numeric</td>
@@ -189,7 +189,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>String</td>
@@ -213,7 +213,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>String</td>
@@ -230,7 +230,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>String</td>
@@ -247,7 +247,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>String</td>
@@ -264,7 +264,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Numeric</td>
@@ -281,7 +281,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Numeric</td>
@@ -298,7 +298,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Numeric</td>
@@ -316,7 +316,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Numeric</td>
@@ -333,7 +333,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Boolean</td>
@@ -358,7 +358,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Boolean</td>
@@ -383,7 +383,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Boolean</td>
@@ -400,7 +400,7 @@ our.following などと同等の表現として \*.following
  <tr bgcolor="#cccccc">
   <th>左項</th>
   <th>右項</th>
-  <th>戻り値</th>
+  <th>演算結果</th>
  </tr>
  <tr align=center>
   <td>Boolean</td>
@@ -408,3 +408,4 @@ our.following などと同等の表現として \*.following
   <td>Boolean</td>
  </tr>
 </table>
+

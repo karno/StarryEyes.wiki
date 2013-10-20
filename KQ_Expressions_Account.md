@@ -25,23 +25,26 @@
 アカウント登録数が1つだけであってもwe, our などは複数となり、Setのみでの取得となります。
 
 # フィールドを指定したとき
-@user や our などに続けてフィールドを指定したときに得られる数値です。
+@user や our などに続けてフィールドを指定したときに得られる値です。
 
-## .friend, .friends, .following, .followings
+## Set
+Set型を返すフィールド一覧です。(今のところ、アカウントオブジェクトの各フィールドはSet型の値しか返しません。)
+
+### .friend, .friends, .following, .followings
 
 そのユーザーのフォローが得られます(Krileに登録済みのアカウントのみ)。
 Set型のみを返します。
 
 複数のアカウントに対してfriendを取得すると、それらの和集合となります。
 
-## .follower, .followers
+### .follower, .followers
 
 そのユーザーのフォロワーが得られます(Krileに登録済みのアカウントのみ)。
 Set型のみを返します。
 
 複数のアカウントに対してfollowerを取得すると、それらの和集合となります。
 
-## .block, .blocks, .blocking, .blockings
+### .block, .blocks, .blocking, .blockings
 
 そのユーザーのブロックが得られます(Krileに登録済みのアカウントのみ)。
 Set型のみを返します。

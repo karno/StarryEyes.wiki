@@ -62,6 +62,8 @@ RTしたツイートを抽出することができます。
 また、`rts contains @karno.following && rts contains @karno.followers` とすると、相互フォローが
 RTしたツイートを抽出することができます。
 
+Krileに @haru067 のアカウントが登録されていなくても、@haru067 の情報が存在するなら(@haru067のツイートをKrileで受信したことがあれば)、`favs contains @haru067` とすることで、@haru067 がお気に入り登録したツイートを判別することができます。
+
 さらに、 `!(user in our.followers)` とすると、フォローされていないユーザーのみのツイートを抽出
 することだってできます。
 

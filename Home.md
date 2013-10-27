@@ -20,5 +20,3 @@ Krile StarryEyesについての補足ドキュメント集です。
 ## Plugin Development Document
 * [[Overview|Ext_Overview]] - プラグイン開発についての概要です。
 
-## Migrate from Krile Mystique
-* [[Account Migration|Account_Migration]] - Krile Mystiqueからアカウントを移行する手順です。複数のアカウントを一気に移行したい場合などにどうぞ。

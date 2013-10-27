@@ -4,6 +4,7 @@ Krile StarryEyesについての補足ドキュメント集です。
 ## Release Notes
 * [[Release Notes|ReleaseNote]] - Krileの更新履歴です。
 * [[System Requirements|SystemRequirements]] - Krileの動作に必要な環境についてです。
+* [[Maintenance|Maintenance]] - Krileのメンテナンス・アンインストールに関する情報です。
 
 ## Krile Query Language
 * [[Overview|KQ_Overview]] - Krile Queryについての簡単な記述です。

@@ -32,8 +32,8 @@
 `from list:"ユーザー名/リスト名"` でどうぞ。
 
 ## ふぁぼられを見たい
-`where user contains us && favs > 0` でふぁぼられを見ることができます。  
-`where user contains us && (favs > 0 || rts > 0)`とすると、ふぁぼられたかRTされたツイートを見ることができます。
+`where user in us && favs > 0` でふぁぼられを見ることができます。  
+`where user in us && (favs > 0 || rts > 0)`とすると、ふぁぼられたかRTされたツイートを見ることができます。
 
 ## 盛り上がってるツイートを知りたい
 `where rts > 0` とすると、1回以上リツイートされたツイートを見ることが出来ます。  

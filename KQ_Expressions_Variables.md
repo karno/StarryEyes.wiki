@@ -1,5 +1,4 @@
 
-
 # 変数について
 フィルタには変数を置くことができます。  
 変数には、そのフィルタを使ってツイートを評価する際に実際の値が代入されます。
@@ -99,7 +98,7 @@ String 型の値を常に返すような変数です。
   </tr>
 </table>
 
-### rts, retweets, retweeter, retweeters
+### rts, retweets, retweeters
 被リツイート数やリツイートしたユーザーを示します。
 <table>
   <tr>

@@ -5,8 +5,13 @@
 * 1コアあたり 2GHz 以上、2コア以上のマルチコアプロセッサ
 * 8GB 以上のRAM
 * 4GB 以上の空き領域があるSSDドライブ
+* DirectX 11に対応したグラフィックカード
 * 8Mbps 以上の安定したブロードバンド回線
 * Microsoft IME
+
+Windows エクスペリエンス インデックス 6 以上が目安です。  
+Windows 8.1では WIN SCORE SHARE がおすすめ: http://soundengine.jp/software/winscoreshare/
+
 
 ## 最小動作環境
 .NET Framework 4.5, .NET Framework 4.5.1 がインストールできる/インストールされているオペレーティングシステム:

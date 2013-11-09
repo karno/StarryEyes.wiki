@@ -67,8 +67,9 @@
 
 ## +
 
-両項の数値について、加算を行います。
-> 文字列を指定した場合、結合した文字列を返す実装を行う予定です。
+両項の数値について、加算を行います。  
+集合型が指定された場合は、両項の和集合を取得します。  
+文字列を指定した場合、結合した文字列を取得します。
 
 <table>
  <tr bgcolor="#cccccc">
@@ -76,16 +77,27 @@
   <th>右項</th>
   <th>演算結果</th>
  </tr>
-  <tr align=center>
+ <tr align=center>
   <td>Numeric</td>
   <td>Numeric</td>
   <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>String</td>
+  <td>String</td>
+  <td>String</td>
+ </tr>
+ <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
  </tr>
 </table>
 
 ## -
 
-両項の数値について、減算を行います。
+両項の数値について、減算を行います。  
+集合型が指定されたときは、左項から右項を引いた差集合を取得します。
 
 <table>
  <tr bgcolor="#cccccc">
@@ -97,12 +109,18 @@
   <td>Numeric</td>
   <td>Numeric</td>
   <td>Numeric</td>
+ </tr>
+ <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
  </tr>
 </table>
 
 ## \* 
 
 両項の数値について、乗算を行います。  
+集合型が指定されたときは、両項の積集合、共通部分を取り出します。
 
 <table>
  <tr bgcolor="#cccccc">
@@ -114,6 +132,11 @@
   <td>Numeric</td>
   <td>Numeric</td>
   <td>Numeric</td>
+ </tr>
+  <tr align=center>
+  <td>Set</td>
+  <td>Set</td>
+  <td>Set</td>
  </tr>
 </table>
 
@@ -395,4 +418,3 @@ our.following などと同等の表現として \*.following
   <td>Boolean</td>
  </tr>
 </table>
-

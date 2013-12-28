@@ -20,3 +20,5 @@ Krile StarryEyesについての補足ドキュメント集です。
 ## Plugin Development Document
 * [[Overview|Ext_Overview]] - プラグイン開発についての概要です。
 
+## Help
+* [[認証できないとき|Help_Authorize]] - Krileが認証できないときにお読みください。

@@ -19,3 +19,13 @@ Krileで一度でもそのユーザーのツイートを受信したことがあ
 たとえば、 `to contains us` とすると、Krileで認証されているユーザーのどれかに対する返信を抽出することができます。
 
 これらの表現は、[[Expressions - Account Object|KQ_Expressions_Account]] に表されるアカウントオブジェクトに変換されます。
+
+# Set 表現
+数値及びユーザー/アカウント表現をまとめて、Set型とする記述が利用可能です。  
+たとえば、以下のように記述します:
+`[#15147941, @kriletan]`
+
+この記述を用いることで、以下のような表記が行えます:
+`from local where user in [@alice, @bob, @charlie, #12345678]`
+
+そのほか詳しい内容については https://github.com/karno/StarryEyes/pull/61 を参照ください。

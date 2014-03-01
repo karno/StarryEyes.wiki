@@ -3,7 +3,8 @@ Krileの更新履歴を記載しています。
 
 ## 2.9.19 - 14/03/01
 クエリの強化と画像読み込みシステムに関する修正が含まれます。
-* Krile QueryでユーザーのSetリテラルが利用可能になりました。( https://github.com/karno/StarryEyes/wiki/KQ_Expressions_Values ), thanks to @takeshik
+* Krile QueryでユーザーのSetリテラルが利用可能になりました。  
+( https://github.com/karno/StarryEyes/wiki/KQ_Expressions_Values ), thanks to @takeshik
 * 画像キャッシュアルゴリズムを改善。
 * 画像ダウンロード時に非常に多くのスレッドを消費するバグを修正。
 * タブを閉じた後に他のタブが選択できなくなることがあるバグを修正。

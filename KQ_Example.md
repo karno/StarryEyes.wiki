@@ -57,7 +57,7 @@ searchのような複雑なクエリは使えませんが、検索結果をリ�
 
 ## @TwitterJPと@TwitterDevと@twitterapiが見たい
 このユーザのツイートをAPIを取得して受信するときは  
-`from user:@TwitterJP, @TwitterDev, @twitterapi where ()`  
+`from user:"TwitterJP", "TwitterDev", "twitterapi" where ()`  
 です。ホームタイムラインに流れてくるツイートをフィルタしたいときは  
 `from local where user in [@TwitterJP, @TwitterDev, @twitterapi]`  
 となります。

@@ -5,7 +5,7 @@
 右上のクイック検索ボックスに ? を入力してからクエリを入力するとクエリで検索できるよ！  
 ちょっとクエリを試し打ちしたいときにぜひどうぞ。
 
-# ツイートクエリ編
+# ツイートをベースにした抽出
 
 ## キーワード抽出したい
 `where text contains "KEYWORD"`
@@ -46,11 +46,21 @@
 ## #nitiasa で実況したい
 `from track:"#nitiasa"` でどうぞ！
 
+track ソースを使うと、指定キーワードをストリームを使って受信します。  
+searchのような複雑なクエリは使えませんが、検索結果をリアルタイムで受信することができます。
+
 ## リツイートなんて見たくない
 `where !rt` で消し飛ばせます。  
 ほかのクエリと組み合わせるときは末尾に ` && !rt` です。
 
-# ユーザクエリ編
+# ユーザをベースにした抽出
+
+## @TwitterJPと@TwitterDevと@twitterapiが見たい
+このユーザのツイートをAPIを取得して受信するときは  
+`from user:@TwitterJP, @TwitterDev, @twitterapi where ()`  
+です。ホームタイムラインに流れてくるツイートをフィルタしたいときは  
+`from local where user in [@TwitterJP, @TwitterDev, @twitterapi]`  
+となります。
 
 ## フォロワー数がフォロー数より多い人だけ見たい
 `where user.follower > user.following` でどうぞ。

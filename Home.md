@@ -1,4 +1,8 @@
 # StarryEyes Document Library
+
+[English documents are here](KQ_Basic_Examples [English])
+-----
+
 Krile StarryEyesについての補足ドキュメント集です。
 
 ## Release Notes

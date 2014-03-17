@@ -16,8 +16,8 @@
 ## local, all, *
 Krile内に蓄積されているすべてのツイートを検索対象とします。  
 Webからの追加の受信は行わないため、APIレートリミットの対象となりません。  
-また、このフィルタは引数は取りません。  
-例:`from local` , `from * where text contains "krile"`
+引数はKrile内に存在するタブ名です。省略するとKrile内に存在するすべてのツイートが検索対象となります。  
+例:`from local`, `from local:"home"` , `from * where text contains "krile"`
 
 ## home
 Web上で表示されるユーザのホームタイムラインとほぼ同じタイムライン、つまりあなたがフォローしているユーザツイート・あなたへの返信を検索します。  

@@ -65,6 +65,24 @@
 括弧と組み合わせた形である`!()`は多くの場面で利用可能です。  
 たとえば、`!(rts contains @karno)`とすると、@karnoがRTしていないツイートを抽出できます。
 
+# caseful
+
+特殊な単項演算子です。この指定が用いられている文字列を含む比較について、大文字小文字を考慮します。  
+
+<table>
+ <tr bgcolor="#cccccc">
+  <th>項</th>
+  <th>演算結果</th>
+ </tr>
+  <tr align=center>
+  <td>String</td>
+  <td>String</td>
+ </tr>
+</table>
+
+たとえば、`text contains "twitter"` では「twitter」の他に「Twitter」や「TWITTER」もヒットしますが、  
+`caseful text contains "twitter"` では「twitter」のみヒットします。
+
 ## +
 
 両項の数値について、加算を行います。  

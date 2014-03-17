@@ -87,6 +87,21 @@ Set 型の値を常に返すような値です。
 この記述を用いることで、以下のような表記が行えます:
 `from local where user in [@alice, @bob, @charlie, #12345678]`
 
+## list
+値です。特定のリストに登録されているユーザーを表します。ピリオドに続けて、リストオーナー名・リスト名を指定します。  
+たとえば、以下のように記述します:  
+`list.karno.mafia`, `list.karno."後で殺す"`  
+リスト名は、そのまま記述してもダブルクオート(`"`)で括っても動作します。
+
+この記述を用いることで、以下のような表記が行えます:  
+`from local where user in list.karno.aliens`, `from local where !(user in list.karno.aliens)`
+
+**重要: このフィルタでは、「リストに含まれるがフォローしていない」人のツイートは受信できません。**  
+ソースクエリの list:"user/list" 表記をご利用ください。 
+
+NG例: `from local where user in list.karno.notfollowedyet`  
+OK例: `from list:"karno/notfollowedyet"`
+
 ## 多相型
 複数の型を持つ変数です。どの型に決定されるかは演算子に依存します。  
 多層型には変数のみが存在します。

@@ -18,7 +18,7 @@ Krile StarryEyesについての補足ドキュメント集です。
 * [[Expressions - Values And Variables|KQ_Expressions_Values_And_Variables]] - フィルタ表現に利用可能な変数・値についてです。
 * [[Expressions - Account Object|KQ_Expressions_Account]] - 値によって表現されるアカウントオブジェクトについてです。
 * [[Expressions - User Object|KQ_Expressions_User]] - 変数によって表現されるユーザオブジェクトについてです。
-* [[Examples|KQ_Example]] - クエリのサンプルです。難しいことが嫌いな人はまずはここから見るとわかりやすいかも知れません。
+* [[Examples|KQ_Example]] - クエリのサンプルです。 **難しいことが嫌いな人はまずはここから見るとわかりやすいかも知れません。**
 
 ## Plugin Development Document
 * [[Overview|Ext_Overview]] - プラグイン開発についての概要です。

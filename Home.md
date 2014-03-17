@@ -16,8 +16,8 @@ Krile StarryEyesについての補足ドキュメント集です。
 * [[Expressions|KQ_Expressions]] - フィルタについての概要や、データ型、記述についてです。
 * [[Expressions - Operators|KQ_Expressions_Operators]] - フィルタにおける各種演算子です。
 * [[Expressions - Values|KQ_Expressions_Values]] - フィルタ表現に利用可能な値についてです。
-* [[Expressions - Account Object|KQ_Expressions_Account]] - 値によって表現されるアカウントオブジェクトについてです。
 * [[Expressions - Variables|KQ_Expressions_Variables]] - フィルタ表現に利用可能な変数についてです。
+* [[Expressions - Account Object|KQ_Expressions_Account]] - 値によって表現されるアカウントオブジェクトについてです。
 * [[Expressions - User Object|KQ_Expressions_User]] - 変数によって表現されるユーザオブジェクトについてです。
 * [[Examples|KQ_Example]] - クエリのサンプルです。難しいことが嫌いな人はまずはここから見るとわかりやすいかも知れません。
 

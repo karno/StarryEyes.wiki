@@ -5,7 +5,8 @@
 * 1コアあたり 2GHz 以上、2コア以上のマルチコアプロセッサ
 * 8GB 以上のRAM
 * 4GB 以上の空き領域があるSSDドライブ
-* DirectX 11に対応したグラフィックカード
+* 以下の条件を満たす、DirectX 9以降に対応したグラフィックカード  
+VRAM 120MB以上、Pixel Shader 2.0以降、Vertex Shader 2.0以降、4つ以上のMulti Texture Unit 
 * 8Mbps 以上の安定したブロードバンド回線
 * Microsoft IME
 

@@ -31,7 +31,9 @@ Windows 8.1では WIN SCORE SHARE がおすすめ: http://soundengine.jp/softwar
 
 ## 環境によって確認されている不具合
 * ATOKは入力中に入力内容が消えることがあります。  
-ATOKのバグです。[テキストサービスを使用しない設定にする](http://support.justsystems.com/faq/1032/app/servlet/qadoc?QID=049863)ことで、症状を抑えることができますが、Windows Store Appを利用することができなくなります。
+ATOKのバグです。月額版をご利用の方は、このパッチで修正できるようです: 
+http://support.justsystems.com/faq/1032/app/servlet/qadoc?QID=054445 (64bit版)  
+または、[テキストサービスを使用しない設定にする](http://support.justsystems.com/faq/1032/app/servlet/qadoc?QID=049863)ことで、症状を抑えることができますが、Windows Store Appを利用することができなくなります。
 * Mac BootCampや各種Virtual Machine上で正しく動作しないことがあります。  
 あなたの環境以外で再現しない場合、VMや各種ユーティリティとの相性が悪いか、もしくはそれらのバグです。サポート対象外となります。  
 ハードウェアレンダリングをしない設定にすることで改善する可能性がありますが、MacはMacのアプリをご利用いただくのが最も賢い選択かと思われます。

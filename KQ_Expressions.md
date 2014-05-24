@@ -35,7 +35,6 @@
 
 # 関連項目
 * [[Expressions - Operators|KQ_Expressions_Operators]] - フィルタにおける各種演算子です。
-* [[Expressions - Values|KQ_Expressions_Values]] - フィルタ表現に利用可能な値についてです。
+* [[Expressions - Values And Variables|KQ_Expressions_Values_And_Variables]] - フィルタ表現に利用可能な変数・値についてです。
 * [[Expressions - Account Object|KQ_Expressions_Account]] - 値によって表現されるアカウントオブジェクトについてです。
-* [[Expressions - Variables|KQ_Expressions_Variables]] - フィルタ表現に利用可能な変数についてです。
 * [[Expressions - User Object|KQ_Expressions_User]] - 変数によって表現されるユーザオブジェクトについてです。

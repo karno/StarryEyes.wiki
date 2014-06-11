@@ -4,11 +4,11 @@
 ## How to create/modify a Query
 First, right click on the white space under the textbox and select the first option, which should look like this:
 
-![Column_RightClick_Example](http://puu.sh/7kX2K.png)
+![Column_RightClick_Example](http://puu.sh/9oYCr.png)
 
 After that, you can see the following Window:
 
-![KrileQuery_Window](http://puu.sh/7kXco.png)
+![KrileQuery_Window](http://puu.sh/9oYHD.png)
 
 There are only two elements in this Window, we want to focus on, for now:
 * The top-most field is for the name of the column, _choose something that explains it easily!_

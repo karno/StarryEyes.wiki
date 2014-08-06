@@ -1,7 +1,7 @@
 # Release Notes
 Describing update history.
 
-## 2.9.39 - 13/08/06
+## 2.9.39 - 14/08/06
 Improve database performance and scroll management.
 * Change database access strategy.
 * Support in-memory database mode. (Can be changed in high-level setting.)

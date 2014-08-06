@@ -1,6 +1,14 @@
 # Release Notes
 Describing update history.
 
+## 2.9.39 - 13/08/06
+Improve database performance and scroll management.
+* Change database access strategy.
+* Support in-memory database mode. (Can be changed in high-level setting.)
+* Do not notify backfilled tweets as default. (This behavior can be changed in setting.)
+* Improve scroll management reliability.
+* Fix bug of infinite loading older tweets.
+
 ## 2.9.38 - 14/08/03
 Contains various bug fixes and improve reliability.
 * You can revert to default consumer key. (account number cap is appled when revert.)

@@ -1,6 +1,21 @@
 # Release Notes
 Describing update history.
 
+## 2.9.40 - 14/08/11
+Contains improves reliability, bugfixes, display improvements.
+* Implement compact multi-line mode.
+* Display receiver account information in direct messages.
+* Display retweeter's image in retweet.
+* Accept tab key to completion in input box.
+* Attach image with Ctrl+V when clipboard content is image.
+* Add context menu to query editor.
+* Improve scroll management.
+* Timeout threshold of image become shorter.
+* Update dependent libraries.
+* Fix: timeline scroll management is buggy in refreshing timeline.
+* Fix: description is not annotated correctly in user profile.
+* Fix: crash when optimizing database.
+
 ## 2.9.39 - 14/08/06
 Improve database performance and scroll management.
 * Change database access strategy.

@@ -1,6 +1,18 @@
 # Release Notes
 Describing update history.
 
+## 2.9.41 - 14/08/26
+Improve general performance, slightly reduces memory consumption.
+* improve timeline performance, reduce memory consumption.
+* improve image-loading performance, improve reliability, reduce memory consumption.
+* update theme candidates when theme files are changed.
+* Fix: crash bug when sending direct messages.
+* Fix: display twice sharp(#) when searching by hashtag.
+* Fix: some information is not decoded correctly.
+* Fix: themes did not applied in some timeline buttons.
+* Fix: selected state was not updated when selected status is removed from timeline.
+* Fix: "Always Lock" scroll strategy is not applied.
+
 ## 2.9.40 - 14/08/11
 Contains improves reliability, bugfixes, display improvements.
 * Implement compact multi-line mode.

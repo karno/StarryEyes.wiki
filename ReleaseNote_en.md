@@ -1,6 +1,15 @@
 # Release Notes
 Describing update history.
 
+## 2.9.42 - 14/08/28
+Fix account selection problem, etc.
+* expand display_url in reply marker and event history view.
+* Fix: accounts could not select when any accounts are not bound in tab.
+* Fix: crash when unlock auto-selected account.
+* Fix: themes are not applied in some controls in detail settings.
+* Fix: crash when selecting text, or doing drag drop.
+* Fix: improve process when update failed in update agent.
+
 ## 2.9.41 - 14/08/26
 Improve general performance, slightly reduces memory consumption.
 * improve timeline performance, reduce memory consumption.

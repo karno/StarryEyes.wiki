@@ -1,6 +1,16 @@
 # Release Notes
 Describing update history.
 
+## 2.9.43 - 14/09/26
+Support multiple image(display only), official mute, and improve performance.
+* Support showing multiple image thumbnails.
+* Improve performance of preparing timeline.
+* Support twitter official mute feature.
+* Bundle "Starry Night" theme.
+* Implement executing forced GC by clicking uptime label.
+* Take measure of preventing freezes of user interface.
+* Fix: sentence in URL is not searched when search tweets via search-box.
+
 ## 2.9.42 - 14/08/28
 Fix account selection problem, etc.
 * expand display_url in reply marker and event history view.

@@ -1,6 +1,11 @@
 # Release Notes
 Describing update history.
 
+## 2.9.44 - 14/09/27
+Fix bug of mutes, implement timeline auto-trimming feature.
+* Implement function of cleaning old tweets automatically.
+* Fix: user timeline could not received due to mute system bug.
+
 ## 2.9.43 - 14/09/26
 Support multiple image(display only), official mute, and improve performance.
 * Support showing multiple image thumbnails.

@@ -1,6 +1,12 @@
 # Release Notes
 Describing update history.
 
+## 2.9.45 - 14/10/15
+Fix problem of connection to twitter, and other.
+* Fix: any connections were failed due to twitter's api requirement change.
+* Fix: user streams reconnection algorithm works not correctly.
+* Fix: thumbnail setting is not applied correctly.
+
 ## 2.9.44 - 14/09/27
 Fix bug of mutes, implement timeline auto-trimming feature.
 * Implement function of cleaning old tweets automatically.

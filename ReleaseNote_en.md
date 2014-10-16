@@ -1,6 +1,14 @@
 # Release Notes
 Describing update history.
 
+## 2.9.46 - 14/10/17
+Fix problem of connection on Windows Vista.
+* Fix: connection fails on Windows Vista.
+* Fix: Jumping scroll to top when pixel-base scroll is disabled.
+* Check updates on startup.
+* Show messages when updates are available.
+* Fix some behaviours.
+
 ## 2.9.45 - 14/10/15
 Fix problem of connection to twitter, and other.
 * Fix: any connections were failed due to twitter's api requirement change.

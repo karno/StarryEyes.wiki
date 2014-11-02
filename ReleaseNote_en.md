@@ -1,6 +1,12 @@
 # Release Notes
 Describing update history.
 
+## 2.9.47 - 14/11/02
+Improve general performance.
+* Improve timeline performance.
+* Improve behaviors in single-line display mode.
+* Runtime information is contained in the feedback report.
+
 ## 2.9.46 - 14/10/17
 Fix problem of connection on Windows Vista.
 * Fix: connection fails on Windows Vista.

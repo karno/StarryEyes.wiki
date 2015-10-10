@@ -3,7 +3,7 @@ Krileの更新履歴を記載しています。
 
 English version is available: [Release Note(EN)](ReleaseNote_en)
 
-## 2.9.50 - 14/10/10
+## 2.9.50 - 15/10/10
 User Streams受信系を更新しました。
 * User Streamsの受信処理を軽量化・高速化。
 * 依存ライブラリ群を更新。

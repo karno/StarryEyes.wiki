@@ -3,6 +3,12 @@ Krileの更新履歴を記載しています。
 
 English version is available: [Release Note(EN)](ReleaseNote_en)
 
+## 3.1.0 - 17/09/12
+頂いていたpull requestによる更新を反映しました。
+* 64bit IDを持つユーザを正しく取り扱えない問題に対処 (from @shibafu528)
+* バックステージビュー及び通知に表示されるイベントの整理と挙動を変更 (from @RainbowCrashe)
+* 自分のツイートのリツイートや拡張ツイートの取扱を修正 (from @cobodo)
+* has_media クエリ(boolean) を追加 (from @cobodo)
 
 ## 3.0.0 - 16/02/06
 安定性の改善などを行いました。

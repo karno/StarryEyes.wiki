@@ -3,6 +3,10 @@ Krileの更新履歴を記載しています。
 
 English version is available: [Release Note(EN)](ReleaseNote_en)
 
+## 3.5.0 (Test) - 18/02/25
+User Streamsが終わる前に、新エンジンへ更新しました。
+* Twitterアクセスエンジンを[Cadena](https://github.com/karno/Cadena)へ更新。
+
 ## 3.1.0 - 17/09/12
 頂いていたpull requestによる更新を反映しました。
 * 64bit IDを持つユーザを正しく取り扱えない問題に対処 (from @shibafu528)
